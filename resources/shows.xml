@@ -8892,4 +8892,27 @@
 		</show>
 	</annual>
 
+	<annual>
+		<year>2027</year>
+		<show>
+			<date>Saturday, January 30</date>
+			<venue>Phoenix Concert Theatre, Toronto</venue>
+			<headliner>
+				<name>SuperSonic</name>
+			</headliner>
+			<notes>Q107 Presents Once Upon A Time / Oasis Tribute Band</notes>
+		</show>
+		<show>
+			<date>Saturday, March 13</date>
+			<venue>History, Toronto</venue>
+			<headliner>
+				<name>Silversun Pickups</name>
+			</headliner>
+			<support>
+				<name>Hannah Cole</name>
+			</support>
+			<notes>Tenterhooks Tour</notes>
+		</show>
+	</annual>
+
 </shows>
